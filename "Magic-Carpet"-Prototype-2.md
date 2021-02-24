@@ -30,6 +30,6 @@ The question I want to address is: Did the environment and character motion succ
 * How much time did you take to explore the game?
 
 ***
-### ## # If there are error on GitHub, download the game here 
+### If there are error on GitHub, download the game here 
 * for Windows Build: https://eloracchao-k.itch.io/magic-carpet
 * for MacOs: https://eloracchao-k.itch.io/magic-carpet-prototype-2-by-eloracchao-k
