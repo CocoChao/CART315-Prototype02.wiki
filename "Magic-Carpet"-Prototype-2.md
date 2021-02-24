@@ -15,6 +15,7 @@ The question I want to address is: Did the environment and character motion succ
 * Add Levels (more obstacle or harder to reach)
 * Restart the game if the player falls into the void/or into the forest
 * Option to increase the player's speed
+* Invisible walls and roof so the player does not fly outside the terrains
 * Option to switch or personalize carpet (optional)
 
 ## Questions for play tester:
