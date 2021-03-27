@@ -1,5 +1,3 @@
-# Editing Prototype 1 - Design Journal
-
 ## Inspiration & Question
 I was strongly inspired by many flight simulator on mobile games. My goal was to create a similar environment and user experience.
 The question I want to address is: Did the environment and character motion successfully create a simulation experience?
